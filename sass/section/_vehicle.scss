@@ -1,6 +1,90 @@
-.vehicle{
-    &__image{
-        width: 150px;
-        height: 150px;
+.vehicle {
+    padding-top: 60px;
+    padding-bottom: 35px;
+
+    &__allboxing {
+        display: flex;
+    }
+
+    &__list {
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+    }
+
+    &__item_svg {
+        display: flex;
+    }
+
+    &__box {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #ebebeb;
+        border-radius: 15px;
+        height: 70px;
+    }
+
+    &__subtext {
+        font-size: 18px;
+        font-weight: 500;
+        line-height: 1.2;
+        letter-spacing: 0.05em;
+        color: #525252;
+        max-width: 400px;
+    }
+
+    &__title {
+        font-size: 24px;
+        font-weight: 600;
+        line-height: 1.2;
+        letter-spacing: 0.05em;
+        color: #ffbc57;
+    }
+
+    &__subtitle {
+        font-size: 36px;
+        font-weight: 650;
+        line-height: 1.2;
+        letter-spacing: 0.05em;
+    }
+
+    &__text {
+        font-size: 18px;
+        font-weight: 500;
+        line-height: 1.2;
+        letter-spacing: 0.05em;
+        color: #525252;
+    }
+
+    &__list_svg {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+
+    &__svg {
+        width: 25px;
+        height: 25px;
+        margin-right: 15px;
+    }
+
+    &__boxing {
+        display: flex;
+        align-items: center;
+        gap: 3px;
+        margin-right: 25px;
+    }
+
+    &__image {
+        width: 140px;
+        height: 140px;
+        border-radius: 10px;
+
+        @media screen and (min-width: 1200px) {
+            width: 150px;
+            height: 150px;
+        }
     }
 }

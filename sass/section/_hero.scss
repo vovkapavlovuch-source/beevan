@@ -1,7 +1,7 @@
 .hero {
     padding-top: 60px;
     padding-bottom: 35px;
-    background-image: url(https://img.magnific.com/free-photo/grunge-black-concrete-textured-background_53876-124541.jpg?semt=ais_hybrid&w=740&q=80);
+    background-image: url(../images/mobile/hero-mobile.avif);
     background-repeat: no-repeat;
     background-size: cover;
 
@@ -36,12 +36,16 @@
     }
 
     &__subtitle {
-        font-size: 46px;
+        font-size: 42px;
         font-weight: 700;
         line-height: 1.2;
         letter-spacing: 0.05em;
         color: #ffbc57;
         margin-bottom: 10px;
+
+        @media screen and (min-width: 480px){
+            font-size: 46px;
+        }
     }
 
     &__text {
