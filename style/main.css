@@ -354,6 +354,13 @@ img {
   width: 25px;
   height: 25px;
   margin-right: 15px;
+  fill: #ffbc57;
+}
+.vehicle__subsvg {
+  width: 30px;
+  height: 30px;
+  margin-right: 15px;
+  fill: #ffbc57;
 }
 .vehicle__boxing {
   display: flex;

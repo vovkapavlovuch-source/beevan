@@ -18,5 +18,15 @@
 <path fill="none" stroke="#ffc107" style="stroke: var(--color1, #ffc107)" stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="4" stroke-width="2.6667" d="M16 28c5.333-4.667 10.667-10.109 10.667-15.333 0-5.891-4.776-10.667-10.667-10.667s-10.667 4.776-10.667 10.667c0 5.224 5.333 10.667 10.667 15.333z"></path>
 <path fill="none" stroke="#ffc107" style="stroke: var(--color1, #ffc107)" stroke-linejoin="miter" stroke-linecap="butt" stroke-miterlimit="4" stroke-width="2.6667" d="M20 12.667c0 2.209-1.791 4-4 4s-4-1.791-4-4c0-2.209 1.791-4 4-4s4 1.791 4 4z"></path>
 </symbol>
+<symbol id="icon-stack" viewBox="0 0 32 32">
+<path d="M24.496 26.962v-7.144h2.388v9.515h-21.55v-9.515h2.388v7.144h16.775z"></path>
+<path d="M10.357 19.141l11.721 2.433 0.496-2.34-11.721-2.433-0.496 2.34zM11.907 13.598l10.853 5.019 0.992-2.155-10.853-5.050-0.992 2.186zM14.915 8.302l9.209 7.606 1.519-1.817-9.209-7.606-1.519 1.817zM20.868 2.667l-1.923 1.416 7.132 9.546 1.923-1.416-7.132-9.546zM10.109 24.56h11.969v-2.371h-11.969v2.371z"></path>
+</symbol>
+<symbol id="icon-water" viewBox="0 0 32 32">
+<path stroke-linejoin="round" stroke-linecap="round" stroke-miterlimit="4" stroke-width="2.6667" d="M16 29.333c-5.891 0-10.667-4.776-10.667-10.667 0-4.669 3.613-8.404 6.79-11.826l3.876-4.174 3.876 4.174c3.177 3.422 6.79 7.156 6.79 11.826 0 5.891-4.776 10.667-10.667 10.667z"></path>
+</symbol>
+<symbol id="icon-checkmark" viewBox="0 0 32 32">
+<path d="M27 4l-15 15-7-7-5 5 12 12 20-20z"></path>
+</symbol>
 </defs>
 </svg>
