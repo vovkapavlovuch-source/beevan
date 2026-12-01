@@ -71,7 +71,7 @@ img {
 .header__logo {
   width: auto;
   height: 50px;
-  margin-right: 400px;
+  margin-right: 300px;
 }
 @media screen and (min-width: 768px) {
   .header__logo {
@@ -179,7 +179,7 @@ img {
 .hero {
   padding-top: 60px;
   padding-bottom: 35px;
-  background-image: url(../images/mobile/car3.jpg);
+  background-image: url(https://img.magnific.com/free-photo/grunge-black-concrete-textured-background_53876-124541.jpg?semt=ais_hybrid&w=740&q=80);
   background-repeat: no-repeat;
   background-size: cover;
 }
@@ -193,6 +193,17 @@ img {
     background-position: center right;
     min-height: 60vh;
     background-image: url(../images/desktop/car1.jpg);
+  }
+}
+.hero__boxing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+@media screen and (min-width: 768px) {
+  .hero__boxing {
+    display: inline-block;
   }
 }
 .hero__title {
@@ -216,13 +227,17 @@ img {
   line-height: 1.2;
   letter-spacing: 0.05em;
   color: rgb(196, 195, 195);
-  max-width: 350px;
   margin-bottom: 16px;
+  max-width: 350px;
+}
+@media screen and (min-width: 768px) {
+  .hero__text {
+    max-width: 350px;
+  }
 }
 .hero__butn {
   width: 260px;
   height: 50px;
-  margin-right: 69px;
   border-radius: 15px;
   background-color: #ffbc57;
   border: none;
@@ -230,6 +245,11 @@ img {
   justify-content: center;
   align-items: center;
   margin-bottom: 30px;
+}
+@media screen and (min-width: 768px) {
+  .hero__butn {
+    margin-right: 69px;
+  }
 }
 .hero__whatsapp {
   font-weight: 650;

@@ -1,18 +1,29 @@
 .hero {
     padding-top: 60px;
     padding-bottom: 35px;
-    background-image: url(../images/mobile/car3.jpg);
+    background-image: url(https://img.magnific.com/free-photo/grunge-black-concrete-textured-background_53876-124541.jpg?semt=ais_hybrid&w=740&q=80);
     background-repeat: no-repeat;
     background-size: cover;
-    
 
     @media screen and (min-width: 768px) {
         background-image: url(../images/tablet/car2.jpg);
     }
+
     @media screen and (min-width: 1200px) {
         background-position: center right;
         min-height: 60vh;
         background-image: url(../images/desktop/car1.jpg);
+    }
+
+    &__boxing{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        @media screen and (min-width: 768px) {
+            display: inline-block;
+        }
     }
 
 
@@ -39,14 +50,17 @@
         line-height: 1.2;
         letter-spacing: 0.05em;
         color: rgb(196, 195, 195);
-        max-width: 350px;
         margin-bottom: 16px;
+        max-width: 350px;
+
+        @media screen and (min-width: 768px) {
+            max-width: 350px;
+        }
     }
 
     &__butn {
         width: 260px;
         height: 50px;
-        margin-right: 69px;
         border-radius: 15px;
         background-color: #ffbc57;
         border: none;
@@ -54,6 +68,10 @@
         justify-content: center;
         align-items: center;
         margin-bottom: 30px;
+
+        @media screen and (min-width: 768px) {
+            margin-right: 69px;
+        }
     }
 
     &__whatsapp {
