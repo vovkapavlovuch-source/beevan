@@ -72,21 +72,13 @@
         }
     }
 
-
-
     &__list {
         display: flex;
         flex-direction: column;
-        // width: 450px;
         align-items: start;
 
         @media screen and (min-width: 768px) {
             flex-direction: row;
-            // width: 518px;
-        }
-
-        @media screen and (min-width: 1200px) {
-            // width: 583px;
         }
     }
 
