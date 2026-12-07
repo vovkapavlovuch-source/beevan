@@ -670,6 +670,9 @@ img {
   align-items: center;
   margin-left: 25px;
 }
+.social__link {
+  color: black;
+}
 
 .process {
   padding-top: 50px;
