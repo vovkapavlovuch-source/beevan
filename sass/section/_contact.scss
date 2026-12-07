@@ -1,0 +1,15 @@
+.contact{
+    padding-top: 60px;
+    padding-bottom: 35px;
+
+    &__boxall{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    &__logo{
+        width: 100px;
+        height: 100px;
+    }
+}

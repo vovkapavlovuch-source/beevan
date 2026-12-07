@@ -18,7 +18,7 @@
 
 <body>
     <!-- header -->
-    <section class="header">
+    <section id="header" class="header">
         <div class="container">
             <div class="header__box">
                 <a class="header__link" href="">
@@ -26,40 +26,53 @@
                 </a>
                 <div class="header__tablet">
                     <nav class="header__nav">
-                        asdasd
                         <ul class="header__list">
                             <li class="header__item">
-                                <a class="header__links" href="">Home</a>
+                                <a class="header__links" href="#header">Home</a>
                             </li>
                             <li class="header__item">
-                                <a class="header__links" href="">Onze bus</a>
+                                <a class="header__links" href="#hero">Onze bus</a>
                             </li>
                             <li class="header__item">
-                                <a class="header__links" href="">Voordelen</a>
+                                <a class="header__links" href="#benefits">Voordelen</a>
                             </li>
                             <li class="header__item">
-                                <a class="header__links" href="">Hoe te huren</a>
+                                <a class="header__links" href="#social">Socials</a>
                             </li>
                             <li class="header__item">
-                                <a class="header__links" href="">Contact</a>
+                                <a class="header__links" href="#process">Hoe te huren</a>
+                            </li>
+                            <li class="header__item">
+                                <a class="header__links" href="#contact">Contact</a>
                             </li>
                         </ul>
                     </nav>
                     <div class="header__boxing">
-                        <button type="button" class="header__button">
-                            <svg class="header__svg-whatsapp">
-                                <use href="./images/symbol-defs.svg#icon-whatsapp"></use>
-                            </svg>
-                            <a class="header__whatsapp" href="">Schrijf op WhatsApp</a>
-                        </button>
-                        <ul class="header__listing">
-                            <li class="header__items">
-                                <a class="header__nid" href="./index.html">Nd</a>
-                            </li>
-                            <li class="header__items">
-                                <a class="header__eng" href="./england.html">En</a>
-                            </li>
-                        </ul>
+                        <a class="header__link" href="https://wa.me/31617218101" target="_blank"><button type="button"
+                                class="header__button">
+                                <svg class="header__svg-whatsapp">
+                                    <use href="./images/symbol-defs.svg#icon-whatsapp"></use>
+                                </svg>
+                                <p class="header__whatsapp">Schrijf op WhatsApp</p>
+                            </button>
+                        </a>
+                        <details class="header__dropdown">
+                            <summary class="header__toggle">language</summary>
+                            <ul class="header__menus">
+                                <li class="header__itemss">
+                                    <svg class="header__svg-nid">
+                                        <use href="./images/symbol-defs.svg#icon-flag-netherlands"></use>
+                                    </svg>
+                                    <a href="./index.html" class="header__linkss">Niderland</a>
+                                </li>
+                                <li class="header__itemss">
+                                    <svg class="header__svg-en">
+                                        <use href="./images/symbol-defs.svg#icon-flag-usa"></use>
+                                    </svg>
+                                    <a href="./england.html" class="header__links">England</a>
+                                </li>
+                            </ul>
+                        </details>
                     </div>
                 </div>
                 <svg class="header__svg">
@@ -69,19 +82,21 @@
         </div>
     </section>
     <!-- hero -->
-    <section class="hero">
+    <section id="hero" class="hero">
         <div class="container">
             <div class="hero__boxing">
                 <h2 class="hero__title">Busverhuur </h2>
                 <h3 class="hero__subtitle">voor uw klussen</h3>
                 <p class="hero__text">Betroubaar transport voor het vervoeren van vracht, meubels, apparatuur en al
                     uwbehoeften.</p>
-                <button type="button" class="hero__butn">
-                    <svg class="hero__svg">
-                        <use href="./images/symbol-defs.svg#icon-whatsapp"></use>
-                    </svg>
-                    <a class="hero__whatsapp" href="">Schrijf op WhatsApp</a>
-                </button>
+                <a class="hero__link" href="https://wa.me/31617218101" target="_blank"><button type="button"
+                        class="hero__butn">
+                        <svg class="hero__svg">
+                            <use href="./images/symbol-defs.svg#icon-whatsapp"></use>
+                        </svg>
+                        <p class="hero__whatsapp">Schrijf op WhatsApp</p>
+                    </button>
+                </a>
                 <ul class="hero__list">
                     <li class="hero__item">
                         <svg class="hero__photo">
@@ -106,7 +121,7 @@
         </div>
     </section>
     <!-- vehicle -->
-    <section class="vehicle">
+    <section id="vehicle" class="vehicle">
         <div class="container">
             <div class="vehicle__allboxing">
                 <div class="vehicle__div">
@@ -210,7 +225,7 @@
         </div>
     </section>
     <!-- benefits -->
-    <section class="benefits">
+    <section id="benefits" class="benefits">
         <div class="container">
             <h2 class="benefits__title">Waarom kiezen voor <span class="benefits__yellow">BEEVA</span>N?</h2>
             <ul class="benefits__list">
@@ -250,11 +265,13 @@
         </div>
     </section>
     <!-- social -->
-    <section class="social">
+    <section id="social" class="social">
         <div class="container">
-            <h2 class="social__title">Onze sociale media</h2>
-            <p class="social__subtitle">Volg ons op sociale media om de werkelijke staat van de bus, voorbeelden van
-                transporten en de laatste updates te bekijken.</p>
+            <div class="social__mobile">
+                <h2 class="social__title">Onze sociale media</h2>
+                <p class="social__subtitle">Volg ons op sociale media om de werkelijke staat van de bus, voorbeelden van
+                    transporten en de laatste updates te bekijken.</p>
+            </div>
             <ul class="social__list">
                 <li class="social__item">
                     <div class="social__box">
@@ -268,7 +285,9 @@
                     <p class="social__text">Foto's en video-rondleidingen van de bus, afmetingen van de laadruimte en
                         echte
                         voorbeelden van het vervoeren van meubels en apparatuur.</p>
-                    <button class="social__butn" type="button">Ga naar Instagram</button>
+                    <a class="social__link"
+                        href="https://www.instagram.com/beevan.26?lqvp=ZmVkcjcwbG1mMnQy&utm_source=qr"
+                        target="_blank"><button class="social__butn" type="button">Ga naar Instagram</button></a>
                 </li>
                 <li class="social__item">
                     <div class="social__box">
@@ -282,7 +301,8 @@
                     <p class="social__text">Korte video's van het laden van vracht, rondleidingen door de cabine en
                         handige
                         tips voor je rit.</p>
-                    <button class="social__butn" type="button">Bekijk video's</button>
+                    <a class="social__link" href="https://www.tiktok.com/@beevan.11?_r=1" target="_blank"><button
+                            class="social__butn" type="button">Bekijk video's</button></a>
                 </li>
                 <li class="social__item">
                     <div class="social__box">
@@ -295,13 +315,14 @@
                     </div>
                     <p class="social__text">Nieuws over onze service, klantbeoordelingen, huurvoorwaarden en actuele
                         aanbiedingen.</p>
-                    <button class="social__butn" type="button">Ga naar pagina</button>
+                    <a class="social__link" href="https://www.facebook.com/share/1AVFn9dSTW/?mibextid=wwXIfr"
+                        target="_blank"><button class="social__butn" type="button">Ga naar pagina</button></a>
                 </li>
             </ul>
         </div>
     </section>
     <!-- process -->
-    <section class="process">
+    <section id="process" class="process">
         <div class="container">
             <div class="process__box">
                 <div class="process__boxing">
@@ -356,7 +377,7 @@
         </div>
     </section>
     <!-- contact -->
-    <section class="contact">
+    <section id="contact" class="contact">
         <div class="container">
             <p class="contact__text">NEEM CONTACT MET MIJ OP</p>
             <h2 class="contact__title">Een bestelwagen nodig? Stuur een berichtje — dan komen we er vast wel uit!</h2>
@@ -364,16 +385,18 @@
             <svg class="contact__whatsapp">
                 <use href="./images/symbol-defs.svg#icon-right"></use>
             </svg>
-            <button class="contact__whatsapp">schrijf op WhatsApp</button>
+            <button class="contact__whatsapp"><a href="https://wa.me/31617218101">schrijf op WhatsApp</a></button>
             <svg class="contact__gmail">
                 <use href="./images/symbol-defs.svg#icon-right"></use>
             </svg>
-            <button class="contact__gmail">schrijven in Gmail</button>
+            <button class="contact__gmail"><a
+                    href="https://mail.google.com/mail/?view=cm&fs=1&to=pdobrianskiy@gmail.com">schrijven in
+                    Gmail</a></button>
             <img class="contact__logo" src="./images/desktop/2.png" alt="logo">
         </div>
     </section>
     <!-- footer -->
-    <section class="footer">
+    <section id="footer" class="footer">
         <img class="footer__logo" src="./images/desktop/1update.png" alt="">
         <nav class="footer__nav">
             <ul class="footer__list">

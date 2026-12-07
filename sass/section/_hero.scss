@@ -15,7 +15,7 @@
         background-image: url(../images/desktop/car1.jpg);
     }
 
-    &__boxing{
+    &__boxing {
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -43,7 +43,7 @@
         color: #ffbc57;
         margin-bottom: 10px;
 
-        @media screen and (min-width: 480px){
+        @media screen and (min-width: 480px) {
             font-size: 46px;
         }
     }
@@ -93,10 +93,15 @@
     }
 
     &__photo {
-        width: 36px;
-        height: 36px;
+        width: 24px;
+        height: 24px;
         fill: #ffbc57;
         margin-right: 10px;
+
+        @media screen and (min-width: 480px) {
+            width: 36px;
+            height: 36px;
+        }
     }
 
     &__list {

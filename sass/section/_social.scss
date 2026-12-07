@@ -2,6 +2,17 @@
     padding-top: 60px;
     padding-bottom: 35px;
 
+    &__mobile{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        @media screen and (min-width: 768px){
+            display: contents;
+        }
+    }
+
     &__title {
         font-size: 36px;
         font-weight: 600;
@@ -39,9 +50,19 @@
 
     &__list {
         display: flex;
+        flex-direction: column;
         align-items: center;
         justify-content: center;
-        gap: 50px;
+        gap: 35px;
+
+        @media screen and (min-width: 768px) {
+            flex-direction: row;
+            gap: 25px;
+        }
+
+        @media screen and (min-width: 1200px) {
+            gap: 50px;
+        }
     }
 
     &__item {
@@ -54,12 +75,20 @@
         height: 200px;
         border-radius: 10px;
 
+        @media screen and (min-width: 768px){
+            width: 270px;
+        }
+
+        @media screen and (min-width: 1200px) {
+            width: 300px;
+        }
+
         &:nth-child(2) .social__text {
             margin-bottom: 30px;
         }
 
         &:nth-child(3) .social__text {
-            margin-bottom: 30px;
+            margin-bottom: 31px;
         }
     }
 
@@ -71,6 +100,16 @@
         margin-bottom: 15px;
         height: 40px;
         margin-left: 25px;
+
+        @media screen and (min-width: 768px) {
+            margin-left: 20px;
+            margin-bottom: 10px;
+        }
+
+        @media screen and (min-width: 1200px) {
+            margin-left: 25px;
+            margin-bottom: 15px;
+        }
     }
 
     &__social {
@@ -78,6 +117,10 @@
         font-weight: 500;
         line-height: 1.2;
         letter-spacing: 0.05em;
+    }
+
+    &__link{
+        color: black;
     }
 
     &__text {
@@ -88,6 +131,16 @@
         max-width: 250px;
         margin-bottom: 15px;
         margin-left: 25px;
+
+        @media screen and (min-width: 768px) {
+            margin-left: 15px;
+            max-width: 200px;
+        }
+
+        @media screen and (min-width: 1200px) {
+            margin-left: 25px;
+            max-width: 250px;
+        }
     }
 
     &__butn {
@@ -101,9 +154,19 @@
         justify-content: center;
         align-items: center;
         margin-left: 25px;
+
+        @media screen and (min-width: 768px) {
+            width: 220px;
+            margin-left: 5px;
+        }
+
+        @media screen and (min-width: 1200px) {
+            width: 250px;
+            margin-left: 25px;
+        }
     }
 
-    &__link{
+    &__link {
         color: black;
     }
 }
