@@ -1319,8 +1319,13 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 5px;
   margin-bottom: 5px;
+}
+@media screen and (min-width: 480px) {
+  .footer__list {
+    gap: 10px;
+  }
 }
 @media screen and (min-width: 768px) {
   .footer__list {
@@ -1333,17 +1338,27 @@ img {
   }
 }
 .footer__item {
-  font-size: 14px;
+  font-size: 12px;
   font-weight: 500;
   line-height: 1.2;
   letter-spacing: 0.05em;
   color: rgb(206, 206, 206);
 }
+@media screen and (min-width: 480px) {
+  .footer__item {
+    font-size: 14px;
+  }
+}
 .footer__logo {
   height: 50px;
   width: 167px;
-  margin-right: 145px;
+  margin-right: 50px;
   margin-bottom: 10px;
+}
+@media screen and (min-width: 480px) {
+  .footer__logo {
+    margin-right: 145px;
+  }
 }
 @media screen and (min-width: 768px) {
   .footer__logo {
