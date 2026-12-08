@@ -21,7 +21,7 @@
     <section id="header" class="header">
         <div class="container">
             <div class="header__box">
-                <a class="header__link" href="">
+                <a class="header__link" href="./index.html">
                     <img class="header__logo" src="./images/desktop/1update.png" alt="logo">
                 </a>
                 <div class="header__tablet">
@@ -75,9 +75,99 @@
                         </details>
                     </div>
                 </div>
-                <svg class="header__svg">
-                    <use href="./images/symbol-defs.svg#icon-menu"></use>
-                </svg>
+                <button data-menu-open class="header__button-menu" type="button">
+                    <svg class="header__svg">
+                        <use href="./images/symbol-defs.svg#icon-menu"></use>
+                    </svg>
+                </button>
+                <div data-menu class="menu is-hidden">
+                    <button data-menu-close class="menu__btn" type="button">
+                        <svg class="menu__close">
+                            <use href="./images/symbol-defs.svg#icon-cross"></use>
+                        </svg>
+                    </button>
+                    <details class="menu__dropdown">
+                        <summary class="menu__toggle">Taal</summary>
+                        <ul class="menu__menus">
+                            <li class="menu__items">
+                                <svg class="menu__svg-nid">
+                                    <use href="./images/symbol-defs.svg#icon-flag-netherlands"></use>
+                                </svg>
+                                <a href="./index.html" class="menu__linkss">Nederlands</a>
+                            </li>
+                            <li class="menu__items">
+                                <svg class="menu__svg-en">
+                                    <use href="./images/symbol-defs.svg#icon-flag-usa"></use>
+                                </svg>
+                                <a href="./england.html" class="menu__linkss">English</a>
+                            </li>
+                        </ul>
+                    </details>
+                    <div class="menu__box">
+                        <nav class="menu__nav">
+                            <ul class="menu__list">
+                                <li class="header__item">
+                                    <a class="menu__links" href="#header">Home</a>
+                                </li>
+                                <li class="menu__item">
+                                    <a class="menu__links" href="#hero">Onze bus</a>
+                                </li>
+                                <li class="menu__item">
+                                    <a class="menu__links" href="#benefits">Voordelen</a>
+                                </li>
+                                <li class="menu__item">
+                                    <a class="menu__links" href="#social">Socials</a>
+                                </li>
+                                <li class="menu__item">
+                                    <a class="menu__links" href="#process">Hoe te huren</a>
+                                </li>
+                                <li class="menu__item">
+                                    <a class="menu__links" href="#contact">Contact</a>
+                                </li>
+                            </ul>
+                        </nav>
+                        <a class="menu__link" href="./index.html">
+                            <img class="menu__logo" src="./images/desktop/23.png" alt="logo">
+                        </a>
+                    </div>
+                    <ul class="menu__list-social">
+                        <li class="menu__item-social">
+                            <a href="" class="menu__link-social">
+                                <svg class="menu__svgs-whatsapp">
+                                    <use href="./images/symbol-defs.svg#icon-whatsapp"></use>
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="menu__item-social">
+                            <a href="" class="menu__link-social">
+                                <svg class="menu__svgs-gmail">
+                                    <use href="./images/symbol-defs.svg#icon-gmail"></use>
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="menu__item-social">
+                            <a href="" class="menu__link-social">
+                                <svg class="menu__svgs-instagram">
+                                    <use href="./images/symbol-defs.svg#icon-instagram"></use>
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="menu__item-social">
+                            <a href="" class="menu__link-social">
+                                <svg class="menu__svgs-tiktok">
+                                    <use href="./images/symbol-defs.svg#icon-tiktok_fill"></use>
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="menu__item-social">
+                            <a href="" class="menu__link-social">
+                                <svg class="menu__svgs-facebook">
+                                    <use href="./images/symbol-defs.svg#icon-Facebook_fill"></use>
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
             </div>
         </div>
     </section>
@@ -415,7 +505,9 @@
         <div class="container">
             <div class="footer__box">
                 <div class="footer__div">
-                    <img class="footer__logo" src="./images/desktop/footer-logo.jpeg" alt="">
+                    <a class="footer__a" href="./index.html">
+                        <img class="footer__logo" src="./images/desktop/footer-logo.jpeg" alt="">
+                    </a>
                     <div class="footer__tablet">
                         <ul class="footer__lists">
                             <li class="footer_items">
@@ -515,7 +607,9 @@
             </p>
         </div>
     </section>
-    <script type="module" src="./style.js"></script>
+
+    <script type="module" src="./js/style.js"></script>
+    <script type="module" src="./js/menu.js"></script>
 </body>
 
 </html>

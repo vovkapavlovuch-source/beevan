@@ -1,0 +1,75 @@
+.header {
+    &__buttons {
+        width: 210px;
+        height: 33px;
+        margin-right: 26px;
+        border-radius: 15px;
+        background-color: #ffbc57;
+        border: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+.hero {
+    &__subtexts {
+        font-weight: 650;
+        font-size: 12px;
+        letter-spacing: .02em;
+        color: rgb(196, 195, 195);
+        max-width: 100px;
+    }
+}
+
+.benefits {
+    &__items {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        &:nth-child(3) .benefits__svg {
+            width: 40px;
+            height: 40px;
+            margin-top: 10px;
+        }
+
+        &:nth-child(4) .benefits__svg {
+            width: 40px;
+            height: 40px;
+            margin-top: 10px;
+        }
+
+        &:nth-child(4) .benefits__subtext {
+            max-width: 210px;
+        }
+    }
+
+    &__subtext {
+        font-size: 14px;
+        font-weight: 600;
+        line-height: 1.2;
+        letter-spacing: 0.05em;
+        color: #525252;
+        max-width: 180px;
+    }
+}
+
+.contact {
+    &__svgs {
+        width: 23px;
+        height: 23px;
+        fill: white;
+        margin-right: 13px;
+        margin-left: 20px;
+    }
+
+    &__svgs2 {
+        width: 25px;
+        height: 25px;
+        fill: rgb(0, 0, 0);
+        margin-right: 13px;
+        margin-left: 20px;
+    }
+}
