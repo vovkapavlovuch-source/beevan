@@ -660,7 +660,7 @@ img {
 }
 
 .social {
-  padding-top: 60px;
+  padding-top: 30px;
   padding-bottom: 35px;
 }
 .social__mobile {
@@ -1126,22 +1126,294 @@ img {
 }
 
 .contact {
-  padding-top: 60px;
+  padding-top: 25px;
   padding-bottom: 35px;
 }
 .contact__boxall {
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
 }
+@media screen and (min-width: 1200px) {
+  .contact__boxall {
+    align-items: start;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .contact__boxall {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+.contact__text {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+  color: #ffbc57;
+  margin-bottom: 5px;
+}
+.contact__title {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+  max-width: 400px;
+}
+@media screen and (min-width: 768px) {
+  .contact__title {
+    font-size: 28px;
+  }
+}
+.contact__title2 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+  max-width: 300px;
+  margin-bottom: 10px;
+  margin-right: 15px;
+}
+@media screen and (min-width: 768px) {
+  .contact__title2 {
+    font-size: 22px;
+    margin-right: 50px;
+    max-width: 500px;
+    margin-bottom: 0px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .contact__title2 {
+    margin-right: 130px;
+  }
+}
+.contact__subtext {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+  color: #353535;
+}
+.contact__div {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+@media screen and (min-width: 768px) {
+  .contact__div {
+    flex-direction: row;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .contact__div {
+    flex-direction: column;
+  }
+}
+.contact__whatsapp {
+  width: 260px;
+  height: 35px;
+  font-weight: 500;
+  border-radius: 20px;
+  border: none;
+  color: white;
+  border: 1px solid green;
+  background-color: #1fad53;
+  display: flex;
+  align-items: center;
+  padding: 5px;
+}
+.contact__gmail {
+  width: 260px;
+  height: 35px;
+  font-weight: 500;
+  border-radius: 20px;
+  border: none;
+  color: rgb(0, 0, 0);
+  border: 1px solid rgb(0, 0, 0);
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  padding: 5px;
+}
 .contact__logo {
-  width: 100px;
-  height: 100px;
+  width: 130px;
+  height: 130px;
+  margin-left: 100px;
+}
+.contact__image {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 10px;
+}
+@media screen and (min-width: 768px) {
+  .contact__image {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 5px;
+  }
+}
+.contact__link {
+  display: none;
+}
+@media screen and (min-width: 1200px) {
+  .contact__link {
+    display: block;
+  }
+}
+.contact__links {
+  display: block;
+}
+@media screen and (min-width: 768px) {
+  .contact__links {
+    display: block;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .contact__links {
+    display: none;
+  }
+}
+.contact__tablet {
+  display: flex;
+  justify-content: center;
+}
+.contact__svg {
+  width: 23px;
+  height: 23px;
+  fill: white;
+  margin-right: 13px;
+  margin-left: 30px;
+}
+.contact__svg2 {
+  width: 25px;
+  height: 25px;
+  fill: rgb(0, 0, 0);
+  margin-right: 13px;
+  margin-left: 30px;
 }
 
 .footer {
-  background-color: grey;
+  padding-top: 20px;
+  padding-bottom: 30px;
+  background-color: #121417;
+}
+.footer__box {
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid rgb(109, 109, 109);
+}
+@media screen and (min-width: 1200px) {
+  .footer__box {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+.footer__div {
+  display: flex;
+  align-items: center;
+}
+.footer__list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 5px;
+}
+@media screen and (min-width: 768px) {
+  .footer__list {
+    gap: 30px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .footer__list {
+    margin-bottom: 0px;
+  }
+}
+.footer__item {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+  color: rgb(206, 206, 206);
 }
 .footer__logo {
-  width: 350px;
+  height: 50px;
+  width: 167px;
+  margin-right: 145px;
+  margin-bottom: 10px;
+}
+@media screen and (min-width: 768px) {
+  .footer__logo {
+    margin-right: 430px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .footer__logo {
+    margin-right: 170px;
+    margin-bottom: 5px;
+  }
+}
+.footer__tablet {
+  display: inline-block;
+}
+@media screen and (min-width: 1200px) {
+  .footer__tablet {
+    display: none;
+  }
+}
+.footer__mobile {
+  display: none;
+}
+@media screen and (min-width: 1200px) {
+  .footer__mobile {
+    display: inline-block;
+  }
+}
+.footer__box {
+  display: flex;
+}
+.footer__lists {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+@media screen and (min-width: 1200px) {
+  .footer__lists {
+    margin-left: 150px;
+  }
+}
+.footer__whatsapp {
+  width: 20px;
+  height: 20px;
+  fill: rgb(206, 206, 206);
+}
+.footer__gmail {
+  width: 20px;
+  height: 20px;
+  fill: rgb(206, 206, 206);
+}
+.footer__tiktok {
+  width: 20px;
+  height: 20px;
+  fill: rgb(206, 206, 206);
+}
+.footer__instagram {
+  width: 20px;
+  height: 20px;
+  fill: rgb(206, 206, 206);
+}
+.footer__facebook {
+  width: 20px;
+  height: 20px;
+  fill: rgb(206, 206, 206);
+}
+.footer__copyright {
+  color: rgb(206, 206, 206);
+  text-align: center;
+  margin-top: 10px;
+  font-size: 12px;
 }/*# sourceMappingURL=main.css.map */

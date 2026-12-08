@@ -380,23 +380,30 @@
     <section id="contact" class="contact">
         <div class="container">
             <div class="contact__boxall">
-                <div class="contact__box">
-                    <p class="contact__text">NEEM CONTACT MET MIJ OP</p>
-                    <h2 class="contact__title">Een bestelwagen nodig? Stuur een berichtje — dan komen we er vast wel
-                        uit!
-                    </h2>
-                    <p class="contact__subtext">Ik reageer snel via WhatsApp en Gmail</p>
+                <div class="contact__tablet">
+                    <div class="contact__box">
+                        <p class="contact__text">NEEM CONTACT MET MIJ OP</p>
+                        <h2 class="contact__title">Een bestelwagen nodig?</h2>
+                        <h2 class="contact__title2">Stuur een bericht — we komen er wel uit!</h2>
+                        <p class="contact__subtext">Ik reageer snel via WhatsApp en Gmail</p>
+                    </div>
+                    <a class="contact__links" href="./index.html">
+                        <img class="contact__image" src="./images/desktop/23.png" alt="logo">
+                    </a>
                 </div>
-                <svg class="contact__whatsapp">
-                    <use href="./images/symbol-defs.svg#icon-right"></use>
-                </svg>
-                <button class="contact__whatsapp"><a href="https://wa.me/31617218101">schrijf op WhatsApp</a></button>
-                <svg class="contact__gmail">
-                    <use href="./images/symbol-defs.svg#icon-right"></use>
-                </svg>
-                <button class="contact__gmail"><a
-                        href="https://mail.google.com/mail/?view=cm&fs=1&to=pdobrianskiy@gmail.com">schrijven in
-                        Gmail</a></button>
+                <div class="contact__div">
+                    <a href="https://wa.me/31617218101"><button class="contact__whatsapp">
+                            <svg class="contact__svg">
+                                <use href="./images/symbol-defs.svg#icon-whatsapp"></use>
+                            </svg> Schrijf op WhatsApp</button>
+                    </a>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=pdobrianskiy@gmail.com"><button
+                            class="contact__gmail">
+                            <svg class="contact__svg2">
+                                <use href="./images/symbol-defs.svg#icon-gmail"></use>
+                            </svg> Schrijven in Gmail</button>
+                    </a>
+                </div>
                 <a class="contact__link" href="./index.html">
                     <img class="contact__logo" src="./images/desktop/23.png" alt="logo">
                 </a>
@@ -405,39 +412,110 @@
     </section>
     <!-- footer -->
     <section id="footer" class="footer">
-        <img class="footer__logo" src="./images/desktop/1update.png" alt="">
-        <nav class="footer__nav">
-            <ul class="footer__list">
-                <li class="footer__item">Home</li>
-                <li class="footer__item">Onze bus</li>
-                <li class="footer__item">Voordelen</li>
-                <li class="footer__item">Hoe te huren</li>
-                <li class="footer__item">Contact</li>
-            </ul>
-        </nav>
-        <ul class="footer__lists">
-            <li class="footer_items">
-                <svg class="footer__whatsapp">
-                    <use></use>
-                </svg>
-            </li>
-            <li class="footer__items">
-                <svg class="footer__gmail">
-                    <use></use>
-                </svg>
-            </li>
-            <li class="footer__items">
-                <svg class="footer__tiktok">
-                    <use></use>
-                </svg>
-            </li>
-            <li class="footer__items">
-                <svg class="footer__instagram">
-                    <use></use>
-                </svg>
-            </li>
-        </ul>
+        <div class="container">
+            <div class="footer__box">
+                <div class="footer__div">
+                    <img class="footer__logo" src="./images/desktop/footer-logo.jpeg" alt="">
+                    <div class="footer__tablet">
+                        <ul class="footer__lists">
+                            <li class="footer_items">
+                                <a href="https://wa.me/31617218101" target="_blank">
+                                    <svg class="footer__whatsapp">
+                                        <use href="./images/symbol-defs.svg#icon-whatsapp"></use>
+                                    </svg>
+                                </a>
+                            </li>
+                            <li class="footer__items">
+                                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=pdobrianskiy@gmail.com"
+                                    target="_blank">
+                                    <svg class="footer__gmail">
+                                        <use href="./images/symbol-defs.svg#icon-gmail-nofill"></use>
+                                    </svg>
+                                </a>
+                            </li>
+                            <li class="footer__items">
+                                <a href="https://www.tiktok.com/@beevan.11?_r=1" target="_blank">
+                                    <svg class="footer__tiktok">
+                                        <use href="./images/symbol-defs.svg#icon-tiktok"></use>
+                                    </svg>
+                                </a>
+                            </li>
+                            <li class="footer__items">
+                                <a href="https://www.instagram.com/beevan.26?lqvp=ZmVkcjcwbG1mMnQy&utm_source=qr"
+                                    target="_blank">
+                                    <svg class="footer__instagram">
+                                        <use href="./images/symbol-defs.svg#icon-instagram"></use>
+                                    </svg>
+                                </a>
+                            </li>
+                            <li class="footer__items">
+                                <a href="https://www.facebook.com/share/1AVFn9dSTW/?mibextid=wwXIfr" target="_blank">
+                                    <svg class="footer__facebook">
+                                        <use href="./images/symbol-defs.svg#icon-facebook"></use>
+                                    </svg>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <nav class="footer__nav">
+                    <ul class="footer__list">
+                        <li class="footer__item">Home</li>
+                        <li class="footer__item">Onze bus</li>
+                        <li class="footer__item">Voordelen</li>
+                        <li class="footer__item">Socials</li>
+                        <li class="footer__item">Hoe te huren</li>
+                        <li class="footer__item">Contact</li>
+                    </ul>
+                </nav>
+                <div class="footer__mobile">
+                    <ul class="footer__lists">
+                        <li class="footer_items">
+                            <a href="https://wa.me/31617218101" target="_blank">
+                                <svg class="footer__whatsapp">
+                                    <use href="./images/symbol-defs.svg#icon-whatsapp"></use>
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="footer__items">
+                            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=pdobrianskiy@gmail.com"
+                                target="_blank">
+                                <svg class="footer__gmail">
+                                    <use href="./images/symbol-defs.svg#icon-gmail-nofill"></use>
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="footer__items">
+                            <a href="https://www.tiktok.com/@beevan.11?_r=1" target="_blank">
+                                <svg class="footer__tiktok">
+                                    <use href="./images/symbol-defs.svg#icon-tiktok"></use>
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="footer__items">
+                            <a href="https://www.instagram.com/beevan.26?lqvp=ZmVkcjcwbG1mMnQy&utm_source=qr"
+                                target="_blank">
+                                <svg class="footer__instagram">
+                                    <use href="./images/symbol-defs.svg#icon-instagram"></use>
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="footer__items">
+                            <a href="https://www.facebook.com/share/1AVFn9dSTW/?mibextid=wwXIfr" target="_blank">
+                                <svg class="footer__facebook">
+                                    <use href="./images/symbol-defs.svg#icon-facebook"></use>
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <p class="footer__copyright">
+                &copy; <span id="current-year">2026</span> BEEVAN. Alle rechten voorbehouden.
+            </p>
+        </div>
     </section>
+    <script type="module" src="./style.js"></script>
 </body>
 
 </html>

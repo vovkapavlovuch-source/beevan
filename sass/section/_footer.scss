@@ -1,7 +1,131 @@
-.footer{
-    background-color: grey;
+.footer {
+    padding-top: 20px;
+    padding-bottom: 30px;
+    background-color: #121417;
 
-    &__logo{
-        width: 350px;
+    &__box {
+        display: flex;
+        flex-direction: column;
+
+        border-bottom: 1px solid rgb(109, 109, 109);
+
+        @media screen and (min-width: 1200px) {
+            flex-direction: row;
+            align-items: center;
+        }
+    }
+
+    &__div {
+        display: flex;
+        align-items: center;
+    }
+
+    &__list {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        margin-bottom: 5px;
+
+        @media screen and (min-width: 768px) {
+            gap: 30px;
+        }
+
+        @media screen and (min-width: 1200px) {
+            margin-bottom: 0px;
+
+        }
+    }
+
+    &__item {
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 1.2;
+        letter-spacing: 0.05em;
+        color: rgb(206, 206, 206);
+    }
+
+    &__logo {
+        height: 50px;
+        width: 167px;
+        margin-right: 145px;
+        margin-bottom: 10px;
+
+        @media screen and (min-width: 768px) {
+            margin-right: 430px;
+        }
+
+        @media screen and (min-width: 1200px) {
+            margin-right: 170px;
+            margin-bottom: 5px;
+        }
+    }
+
+    &__tablet {
+        display: inline-block;
+
+        @media screen and (min-width: 1200px) {
+            display: none;
+        }
+    }
+
+    &__mobile {
+        display: none;
+
+        @media screen and (min-width: 1200px) {
+            display: inline-block;
+        }
+    }
+
+    &__box {
+        display: flex;
+    }
+
+    &__lists {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+
+        @media screen and (min-width: 1200px) {
+            margin-left: 150px;
+        }
+    }
+
+    &__whatsapp {
+        width: 20px;
+        height: 20px;
+        fill: rgb(206, 206, 206);
+    }
+
+    &__gmail {
+        width: 20px;
+        height: 20px;
+        fill: rgb(206, 206, 206);
+    }
+
+    &__tiktok {
+        width: 20px;
+        height: 20px;
+        fill: rgb(206, 206, 206);
+    }
+
+    &__instagram {
+        width: 20px;
+        height: 20px;
+        fill: rgb(206, 206, 206);
+    }
+
+    &__facebook {
+        width: 20px;
+        height: 20px;
+        fill: rgb(206, 206, 206);
+    }
+
+    &__copyright {
+        color: rgb(206, 206, 206);
+        text-align: center;
+        margin-top: 10px;
+        font-size: 12px;
     }
 }
